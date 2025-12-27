@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Web Profil Simple</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <button onclick="showSlide(0)">Profil</button>
+        <button onclick="showSlide(1)">Pengalaman</button>
+        <button onclick="showSlide(2)">Pendidikan</button>
+        <button onclick="showSlide(3)">Kontak</button>
+    </nav>
+
+    <div class="container">
+        <section class="slide active">
+            <h1>Profil</h1>
+            <p>Halo, saya adalah seorang pelajar / pengembang pemula yang tertarik di bidang teknologi dan web.</p>
+        </section>
+
+        <section class="slide">
+            <h1>Pengalaman</h1>
+            <ul>
+                <li>Membuat website sederhana</li>
+                <li>Belajar HTML, CSS, JavaScript</li>
+                <li>Proyek sekolah TJKT</li>
+            </ul>
+        </section>
+
+        <section class="slide">
+            <h1>Pendidikan</h1>
+            <p>SMK - Jurusan TJKT</p>
+            <p>Fokus pada jaringan dan pemrograman dasar</p>
+        </section>
+
+        <section class="slide">
+            <h1>Kontak</h1>
+            <p>Email : contoh@email.com</p>
+            <p>WhatsApp : 08xxxxxxxxxx</p>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
